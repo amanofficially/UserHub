@@ -1,0 +1,10 @@
+/* Tailwind ke 3 base layers import kar rahe hain */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Poori app me ek hi font family use karenge - clean look ke liye */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f8fafc; /* halka slate background */
+}
