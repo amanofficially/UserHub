@@ -1,6 +1,3 @@
-// "dotenv/config" ek side-effect import hai jo import hote hi env vars load kar deta hai.
-// Isse guarantee milti hai ki neeche ke imports (db.js, app.js aur unke andar ke sendEmail.js jaisi
-// files) execute hone se PEHLE hi process.env ready ho chuka ho.
 import "dotenv/config";
 
 import connectDB from "./config/db.js";
