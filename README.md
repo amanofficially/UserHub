@@ -87,9 +87,6 @@ npm run dev
 ```
 
 ## 📌 Future Improvements
-
-- Email Verification
-- Forgot Password
 - Profile Image Upload
 - User Roles
 - Pagination
